@@ -1,0 +1,19 @@
+project_id = "xefutwswelknipzhrpvm"
+
+[functions.get-schema]
+verify_jwt = false
+
+[functions.get-objects]
+verify_jwt = false
+
+[functions.create-collection]
+verify_jwt = false
+
+[functions.delete-collection]
+verify_jwt = false
+
+[functions.create-object]
+verify_jwt = false
+
+[functions.delete-object]
+verify_jwt = false

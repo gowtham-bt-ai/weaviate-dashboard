@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  weaviate-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: weaviate-dashboard
+    ports:
+      - "3000:80"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - weaviate-network
+
+networks:
+  weaviate-network:
+    driver: bridge
